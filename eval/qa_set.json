@@ -1,0 +1,22 @@
+[
+  {"id": 1, "question": "安装 FastAPI 时，想连同官方提供的标准依赖（Uvicorn、CLI 等）一起安装，包名应该写成什么？", "gold": ["fastapi[standard]"]},
+  {"id": 2, "question": "FastAPI 内置的 ReDoc 备选文档，默认在哪个路径可以访问？", "gold": ["/redoc"]},
+  {"id": 3, "question": "OpenAPI 模式（JSON）默认由哪个路径对外提供？", "gold": ["/openapi.json"]},
+  {"id": 4, "question": "如果想彻底关闭 OpenAPI 模式及其文档页面，应该把哪个参数设为 None？", "gold": ["openapi_url=None"]},
+  {"id": 5, "question": "如果想禁用默认的 Swagger UI 交互式文档页面，应该把哪个参数设为 None？", "gold": ["docs_url=None"]},
+  {"id": 6, "question": "在 FastAPI 中给查询参数指定别名（URL 里的参数名与 Python 形参名不同），用哪个参数？", "gold": ["alias"]},
+  {"id": 7, "question": "要接收用户上传的文件或表单数据，除了 FastAPI 还需要安装哪个第三方包？", "gold": ["python-multipart"]},
+  {"id": 8, "question": "文件上传接口中，推荐用哪个类声明文件参数，以便访问文件名、content_type 等属性？", "gold": ["UploadFile"]},
+  {"id": 9, "question": "如果希望某个耗时任务在响应返回之后再执行，应该在路径操作函数里声明什么类型的参数？", "gold": ["BackgroundTasks"]},
+  {"id": 10, "question": "BackgroundTasks 这个类本身直接来自 Starlette 的哪个模块？", "gold": ["starlette.background"]},
+  {"id": 11, "question": "FastAPI 中配置跨域资源共享（CORS）时，应该添加哪个中间件类？", "gold": ["CORSMiddleware"]},
+  {"id": 12, "question": "OAuth2 密码流程配合 Bearer 令牌时，用来从请求中读取令牌的类是哪个？", "gold": ["OAuth2PasswordBearer"]},
+  {"id": 13, "question": "创建 OAuth2PasswordBearer 实例时必须传入的参数叫什么？", "gold": ["tokenUrl"]},
+  {"id": 14, "question": "OAuth2 登录接口里，用来接收用户名和密码表单数据的依赖类叫什么？", "gold": ["OAuth2PasswordRequestForm"]},
+  {"id": 15, "question": "如果要求 grant_type 必须是固定值 password，应该改用哪个类替代 OAuth2PasswordRequestForm？", "gold": ["OAuth2PasswordRequestFormStrict"]},
+  {"id": 16, "question": "想让响应只保留模型里声明的字段、过滤掉多余数据，应该在路径操作装饰器上传入哪个参数？", "gold": ["response_model"]},
+  {"id": 17, "question": "在 FastAPI 中把路由拆分到多个模块时，应该用哪个类来创建路由器？", "gold": ["APIRouter"]},
+  {"id": 18, "question": "测试 FastAPI 应用时，用哪个类作为测试客户端？", "gold": ["TestClient"]},
+  {"id": 19, "question": "使用 SSE 时，如果要设置 event、id、retry、comment 等字段，应该 yield 什么对象？", "gold": ["ServerSentEvent"]},
+  {"id": 20, "question": "FastAPI 的 SQL 数据库教程里，用哪个库同时承担 SQL 数据表和 Pydantic 模型的定义？", "gold": ["SQLModel"]}
+]

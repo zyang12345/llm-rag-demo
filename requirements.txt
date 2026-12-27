@@ -1,0 +1,10 @@
+pypdf>=5.0
+numpy>=1.26
+faiss-cpu>=1.8
+langchain>=1.0
+langchain-core>=1.0
+langchain-openai>=1.0
+langchain-text-splitters>=1.0
+langgraph>=1.0
+fastembed>=0.4
+reportlab>=4.0
