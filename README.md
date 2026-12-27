@@ -121,9 +121,8 @@ python run.py eval --mode api
 | `eval/qa_set.json` | 20 题测试集（问题 + 金标关键词） |
 | `corpus_src/fastapi-zh/` | 公开语料原始 Markdown（FastAPI 中文教程，MIT） |
 | `tools/build_corpus_pdf.py` | 从 `corpus_src/` 重新生成 `data/fastapi_zh_tutorial.pdf` |
-| `docs/一小时带练.md` | 60 分钟逐段讲解与动手清单 |
 
-## 已知局限（面试可以主动说）
+## 已知局限
 
 1. 离线模式生成的是抽取式替身，不是 LLM（答案准确率 0.55 是下限）；接 DeepSeek 后为 0.90，但检索指标两者相同。
 2. 评测集只有 20 题，且由我按语料出题，偏简单；真实场景要扩充并加入“资料里没有答案”的拒答题。
